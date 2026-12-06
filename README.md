@@ -7,7 +7,8 @@
 ![AI](https://img.shields.io/badge/Assistant-Groq%20%2B%20Offline%20Fallback-5b4fcf)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-> **Live Demo:** `[https://your-render-url.onrender.com](https://drishti-ai-studio-mn2x.onrender.com/)` *(Deploy on Render below and replace this link)*
+> **Live Demo:**
+> ![Demo](https://drishti-ai-studio-mn2x.onrender.com/)
 
 ---
 
