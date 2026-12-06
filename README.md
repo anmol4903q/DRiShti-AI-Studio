@@ -8,7 +8,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 > **Live Demo:**
- ![Demo](https://drishti-ai-studio-mn2x.onrender.com/)
+[Demo](https://drishti-ai-studio-mn2x.onrender.com/)
 
 ---
 
@@ -98,7 +98,7 @@ DRiShti-AI-Studio/
 ## ☁️ Deploy Live (Free on Render)
 
 1. Push your latest code to GitHub (`main` branch).
-2. On [render.com](https://render.com), click **New + → Web Service** and connect `Abhay6969-boop/DRiShti-AI-Studio`.
+2. On [render.com](https://render.com), click **New + → Web Service** and connect `https://github.com/anmol4903q/DRiShti-AI-Studio`.
 3. Configure:
    - **Runtime:** `Python 3`
    - **Build Command:** `pip install -r requirements.txt`
