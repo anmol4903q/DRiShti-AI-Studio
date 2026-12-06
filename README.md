@@ -8,7 +8,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 > **Live Demo:**
-> ![Demo](https://drishti-ai-studio-mn2x.onrender.com/)
+ ![Demo](https://drishti-ai-studio-mn2x.onrender.com/)
 
 ---
 
